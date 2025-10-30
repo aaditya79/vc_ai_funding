@@ -6,11 +6,11 @@ execute:
   echo: true
 
 book:
-  title: "YOUR PROJECT TITLE"
+  title: "VC AI Funding"
   author:
-    - AUTHOR1 (UNI1)
-    - AUTHOR2 (UNI2)
-  repo-url: https://github.com/YOUR_GITHUB_ACCOUNT/REPO_NAME
+    - Aaditya Pai (aup2005)
+    - Sripad Karne (sk5695)
+  repo-url: https://github.com/aaditya79/vc_ai_funding.git
   date: today
   page-footer:
     right: |
